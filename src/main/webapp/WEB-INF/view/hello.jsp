@@ -20,7 +20,7 @@
                 <!-- <c:out value="${eric}" />
                 <br> -->
                 <!-- jstl -->
-                ${eric}
+                ${testValueable}
                 <!-- view render ra data use jsp -->
             </h1>
             <h2>
